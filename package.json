@@ -1,0 +1,65 @@
+{
+	"name": "zalo-bot-platform-sdk",
+	"version": "0.1.1",
+	"description": "Node.js SDK for Zalo Bot Platform: all bot API methods, polling, webhook, file upload. Zero dependencies.",
+	"keywords": [
+		"zalo",
+		"zalo-bot",
+		"zalo-bot-api",
+		"zalo-bot-platform",
+		"zalo-bot-sdk",
+		"zalo-sdk",
+		"zalo-messaging",
+		"zalo-chatbot",
+		"chatbot",
+		"bot",
+		"sdk",
+		"typescript",
+		"webhook",
+		"nodejs",
+		"vietnam"
+	],
+	"license": "MIT",
+	"author": {
+		"name": "Nguyễn Chí Cường (cuongcorex)",
+		"email": "chicuong11042002@gmail.com",
+		"url": "https://www.npmjs.com/~cuongcorex"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/chicuongdev2002/zalo-bot-platform-sdk.git"
+	},
+	"homepage": "https://github.com/chicuongdev2002/zalo-bot-platform-sdk#readme",
+	"bugs": {
+		"url": "https://github.com/chicuongdev2002/zalo-bot-platform-sdk/issues",
+		"email": "chicuong11042002@gmail.com"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"type": "commonjs",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./package.json": "./package.json"
+	},
+	"files": ["dist", "examples", "CHANGELOG.md"],
+	"engines": {
+		"node": ">=20.3"
+	},
+	"sideEffects": false,
+	"scripts": {
+		"clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+		"build": "npm run clean && tsc",
+		"test": "npm run build && node --test",
+		"prepack": "npm run build"
+	},
+	"devDependencies": {
+		"@types/node": "^20.19.0",
+		"typescript": "^5.9.3"
+	}
+}
